@@ -1,0 +1,4 @@
+project_id = "vacmgxcaxpxcyldsllpm"
+
+[functions.transform-smile]
+verify_jwt = false
